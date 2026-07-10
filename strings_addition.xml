@@ -1,0 +1,5 @@
+<!-- ADICIONE ESTAS LINHAS em app_pojavlauncher/src/main/res/values/strings.xml -->
+<!-- Depois da linha 433 (discord_invite) -->
+
+    <string name="luizlauncher_button">Visitar LuizLauncher</string>
+    <string name="luizlauncher_url" translatable="false">https://github.com/gleniovanda41-lang/LuizLauncher</string>

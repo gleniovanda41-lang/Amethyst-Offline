@@ -1,0 +1,10 @@
+<!-- ADICIONE ESTE BLOCO em app_pojavlauncher/src/main/res/layout/fragment_launcher.xml -->
+<!-- Depois do </com.kdt.mcgui.LauncherMenuButton> do discord_button -->
+
+            <com.kdt.mcgui.LauncherMenuButton
+                android:id="@+id/luizlauncher_button"
+                style="@style/LauncherMenuButton.Universal"
+                android:layout_width="match_parent"
+                android:drawableStart="@drawable/ic_menu_news"
+                android:text="@string/luizlauncher_button"
+                app:layout_constraintTop_toBottomOf="@id/discord_button" />
