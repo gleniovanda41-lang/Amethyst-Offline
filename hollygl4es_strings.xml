@@ -1,0 +1,5 @@
+<!-- ADICIONE ESTAS LINHAS em app_pojavlauncher/src/main/res/values/strings.xml -->
+<!-- Se nao tiver ainda, procure por 'mcl_setting_renderer' -->
+
+    <!-- String já existe, mas deixe para referência -->
+    <string name="mcl_setting_renderer_gles2_4">Holy GL4ES - (1.21.4&lt; only, fast)</string>
